@@ -19,3 +19,4 @@
 {"at":"2026-11-15T02:20:51.331Z","mode":"capture","events":1268,"newEvents":8,"newPerfs":63,"slotDelta":{"berghain.berlin":11,"sisyduck.com":0,"tresorberlin.com":53},"failures":[]}
 {"at":"2026-11-22T02:47:17.838Z","mode":"capture","events":1272,"newEvents":4,"newPerfs":73,"slotDelta":{"berghain.berlin":15,"sisyduck.com":51,"tresorberlin.com":11},"failures":[]}
 {"at":"2026-11-29T03:26:49.789Z","mode":"capture","events":1272,"newEvents":0,"newPerfs":20,"slotDelta":{"berghain.berlin":15,"sisyduck.com":6,"tresorberlin.com":2},"failures":[]}
+{"at":"2026-12-06T03:39:56.262Z","mode":"capture","events":1284,"newEvents":12,"newPerfs":132,"slotDelta":{"berghain.berlin":14,"sisyduck.com":49,"tresorberlin.com":74},"failures":[]}
